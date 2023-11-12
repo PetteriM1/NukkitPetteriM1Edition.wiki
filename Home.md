@@ -1,0 +1,2 @@
+# Nukkit PetteriM1 Edition
+Nukkit PetteriM1 Edition is a custom version of [Nukkit](https://github.com/CloudburstMC/Nukkit) Minecraft Bedrock Edition server software made for my server [SuomiCraft PE](https://suomicraftpe.ddns.net/). It offers lots of extra features and customization while maintaining great performance and stability.
