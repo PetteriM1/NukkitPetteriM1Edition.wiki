@@ -25,6 +25,9 @@ saves a global counter of known used map IDs
 
 do not modify
 
+## discovery-cache.json and openid-cache.json
+these files store cached data used for Xbox authentication allowing the server to start without connection to Minecraft authentication servers
+
 ## server.properties
 saves all settings
 
