@@ -9,7 +9,7 @@ Most NukkitX plugins will work on Nukkit PetteriM1 Edition but some may need sma
 
 - FakeInventories (NukkitX) https://github.com/PetteriM1/FakeInventories/releases
 - FakeInventories (IWareQ) https://github.com/PetteriM1/FakeInventories-1/releases
-- FAWE https://drive.google.com/file/d/1pTZTk-Wq44ws_0YQ731rgoQ8TDE4lbLL/view
+- FAWE [FastAsyncWorldEdit-nukkit-24.04.19-4808344-1283-22.3.6.jar](https://github.com/SuomiCraftPENetwork/FastAsyncWorldedit/releases/download/untagged-fb153a923351d5f11b33/FastAsyncWorldEdit-nukkit-24.04.19-4808344-1283-22.3.6.jar)
 - Holograms (Creeperface01) https://github.com/PetteriM1/Holograms/releases/
 - Wode structure generators https://github.com/PetteriM1/WorldGeneratorExtension/releases
 
