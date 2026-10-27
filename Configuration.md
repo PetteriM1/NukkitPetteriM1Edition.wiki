@@ -347,9 +347,9 @@ enable block light updates
 
 note: sky light is not implemented
 
-### clear-chunk-tick-list
+~~### clear-chunk-tick-list~~
 
-enable clearing of the chunk ticking list after tick
+~~enable clearing of the chunk ticking list after tick~~
 
 ### cache-chunks
 
@@ -365,9 +365,9 @@ how many chunks need to be loaded before player spawns
 
 how many chunks can be sent per tick
 
-### chunk-ticking-per-tick
+~~### chunk-ticking-per-tick~~
 
-how many chunks can be ticked per tick
+~~how many chunks can be ticked per tick~~
 
 ### chunk-ticking-radius
 
@@ -738,3 +738,39 @@ note: will create noticeable chunk borders in old worlds
 ### ignore-unbreakable-items
 
 ignore item "Unbreakable" nbt
+
+### nethernet ###
+
+enable nethernet signaling on server-port and connections on webrtc-port
+
+### raknet ###
+
+enable raknet on server-port
+
+### webrtc-port ###
+
+udp port for nethernet webrtc connections
+
+default: 20132
+
+### webrtc-mtu ###
+
+set webrtc (nethernet) mtu manually, 0 for automatic
+
+### advertised-addresses ###
+
+public.ip:port separated by "," if not known by the server
+
+### connections-per-address ###
+
+maximum simultaneous connections from the same address
+
+default: 8
+
+### nethernet-identity-password ###
+
+password for persistent nethernet-identity.p12 file
+
+### block-snappy ###
+
+reject Snappy compressed packets
