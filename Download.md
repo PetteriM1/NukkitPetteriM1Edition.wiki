@@ -1,5 +1,5 @@
 # Download Nukkit PetteriM1 Edition
-(Java 8 or later is required to run this program.)
+(Java 17 or later is required to run this program.)
 
 ### Latest Release
 
