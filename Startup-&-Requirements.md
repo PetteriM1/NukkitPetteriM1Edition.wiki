@@ -1,4 +1,4 @@
-[Java 8](https://adoptium.net/temurin/releases/?version=8) or later ([Java 11](https://adoptium.net/temurin/releases/?version=11) is recommended) is required to run this program. Memory allocation is limited if you don't use 64 bit Java version. At least 1GB of RAM reserved for Nukkit is recommended.
+[Java 17](https://adoptium.net/temurin/releases/) or later is required to run this program. Memory allocation is limited if you don't use 64 bit Java version. At least 1GB of RAM reserved for Nukkit is recommended.
 
 # How to start Nukkit PetteriM1 Edition
 
