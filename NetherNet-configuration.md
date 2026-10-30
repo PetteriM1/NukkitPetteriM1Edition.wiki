@@ -17,3 +17,7 @@ Optionally:
 - Set `advertised-addresses` if the server does not see the host's real public IP.
   - In format public-ip:webrtc-port (`advertised-addresses=123.345.56.78:20132`) separated by "," if multiple
 - Set `webrtc-mtu` manually only if tunneling traffic is causing automatic option not to work.
+
+## Issues connecting on consoles?
+
+Do not use firewall to drop packets on 443/tcp. Instead reject/reset the connection or have your website return 404 for /v1/join.
