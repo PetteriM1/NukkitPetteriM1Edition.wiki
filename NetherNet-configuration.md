@@ -10,9 +10,6 @@ In server.properties:
   - Must not be the same as `server-port` if `raknet=on`. You can disable RakNet if you don't need to support old versions.
 
 Optionally:
-- Generate `nethernet-identity.p12`, put it in server directory and set `nethernet-identity-password` to the password of generated `nethernet-identity.p12` file.
-  - Players will be asked to trust the server only on first join.
-  - `keytool -genkeypair -alias identity -keyalg EC -groupname secp384r1 -storetype PKCS12 -keystore nethernet-identity.p12 -storepass nethernet -dname "CN=Your Server" -validity 36500`
 - Update `connections-per-address` (default 8) if needed by certain lan or proxy setups.
 - Set `advertised-addresses` if the server does not see the host's real public IP.
   - In format public-ip:webrtc-port (`advertised-addresses=123.345.56.78:20132`) separated by "," if multiple
