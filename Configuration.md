@@ -28,6 +28,9 @@ do not modify
 ## discovery-cache.json and openid-cache.json
 these files store cached data used for Xbox authentication allowing the server to start without connection to Minecraft authentication servers
 
+## identity.pem
+stores NetherNet identity, regenerated if missing, players will be asked to trust the server again
+
 ## server.properties
 saves all settings
 
