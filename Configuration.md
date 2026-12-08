@@ -770,10 +770,18 @@ maximum simultaneous connections from the same address
 
 default: 8
 
-### nethernet-identity-password ###
+### ~~nethernet-identity-password ###~~
 
-password for persistent nethernet-identity.p12 file
+~~password for persistent nethernet-identity.p12 file~~
 
 ### block-snappy ###
 
 reject Snappy compressed packets
+
+### max-stale-datagrams
+
+after how many stale RakNet datagrams unresponsive connection is closed
+
+### max-received-bytes
+
+how many bytes per second per player can be received before client is disconnected
